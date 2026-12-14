@@ -1,21 +1,23 @@
-# Next.js template
+# Next.js + shadcn/ui Starter Template
 
-This is a Next.js template with shadcn/ui.
+A clean Next.js starter configured with TypeScript, Tailwind CSS, `lucide-react`, and pre-installed shadcn/ui primitives for rapid prototyping and app builds.
 
-## Adding components
+## What's Included
 
-To add components to your app, run the following command:
+- **Framework & Styling:** Next.js, TypeScript, and Tailwind CSS with CSS variables enabled
+- **Icons:** `lucide-react`
+- **Pre-installed UI Primitives (`components/ui/`):**
+  - `button`
+  - `card`
+  - `badge`
+  - `input`
+  - `tabs`
+  - `dialog`
+
+## Getting Started
+
+1. Click **Use this template** on GitHub to create a new repository.
+2. Clone your new repository and install dependencies:
 
 ```bash
-npx shadcn@latest add button
-```
-
-This will place the ui components in the `components` directory.
-
-## Using components
-
-To use the components in your app, import them as follows:
-
-```tsx
-import { Button } from "@/components/ui/button";
-```
+npm install
